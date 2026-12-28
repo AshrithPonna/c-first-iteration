@@ -2,7 +2,8 @@
 using namespace std;
 
 int main() { // primarily named method.
-    cout << "First text!";
+    cout << "First text!" << "\n";
+    cout << "second text!";
     return 0;
-    return 'a';
+    
 }
