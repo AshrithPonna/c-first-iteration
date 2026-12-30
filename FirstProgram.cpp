@@ -3,7 +3,7 @@ using namespace std;
 
 int main() { // primarily named method.
     cout << "First text!\n";
-    cout << "second text!";
+    cout << "second text!" << endl;
     return 0;
     
 }
