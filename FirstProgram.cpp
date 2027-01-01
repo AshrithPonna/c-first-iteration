@@ -8,6 +8,8 @@ int main() { // primarily named method.
     cout << varCheck;
     string check = "hi";
     cout << check;
+    int secondCheck = 1;
+    int firstCheck = ++secondCheck;
     return 0;
     
 }
